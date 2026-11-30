@@ -1,0 +1,7 @@
+2026-11-30 20:10:48,581 INFO Health check: PASS
+2026-11-30 20:10:48,607 INFO TEST 1: no personal recommendations -- PASS; response={'user_id': 2374582, 'recs': [53404, 33311009, 178529, 35505245, 24692821, 795836, 6705392, 32947997, 37384, 45499814], 'sources': ['popular', 'popular', 'popular', 'popular', 'popular', 'popular', 'popular', 'popular', 'popular', 'popular'], 'personal_available': False, 'recent_events': []}
+2026-11-30 20:10:48,622 INFO TEST 2: personal recommendations, no online history -- PASS; response={'user_id': 0, 'recs': [21101463, 48591644, 29213451, 21101461, 574999, 16549426, 18860, 21101465, 2222552, 29175370], 'sources': ['offline', 'offline', 'offline', 'offline', 'offline', 'offline', 'offline', 'offline', 'offline', 'offline'], 'personal_available': True, 'recent_events': []}
+2026-11-30 20:10:48,716 INFO TEST 3: personal recommendations and online history -- PASS; events=[21101463, 48591644, 29213451, 21101461]; response={'user_id': 0, 'recs': [48591846, 574999, 24143071, 16549426, 2222549, 18860, 21101470, 21101465, 2222547, 2222552], 'sources': ['online', 'offline', 'online', 'offline', 'online', 'offline', 'online', 'offline', 'online', 'offline'], 'personal_available': True, 'recent_events': [21101461, 29213451, 48591644]}
+2026-11-30 20:10:48,721 INFO Cleanup: removed only events created by this test run
+2026-11-30 20:10:48,727 INFO ALL 3 SCENARIOS PASSED
+2026-11-30 20:10:48,728 INFO Log file: C:\Users\Yarik\3_sem_mifi\mle-project-rec-sys-music\test_service.log

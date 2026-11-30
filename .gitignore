@@ -167,3 +167,28 @@ cython_debug/
 
 # project environment
 env_recsys_start/
+
+# Local environments
+.venv/
+env_recsys_start/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.aws/
+
+# Data and generated artifacts
+data/
+artifacts/
+duckdb_temp/
+catboost_info/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+__pycache__/
+
+!test_service.log
